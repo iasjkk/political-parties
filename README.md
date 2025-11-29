@@ -27,4 +27,4 @@ This project provides a full end-to-end MLOps workflow running entirely on your 
 ## 🚀 Quickstart
 
 ### 1. Start infrastructure
-
+![Alt text](MLops.png "MLOps Orchestration")
